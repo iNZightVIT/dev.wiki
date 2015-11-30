@@ -92,13 +92,4 @@ myFunction <- function(x, ...)
 
 ###  Example 2: You're fired.
 my_function <- function(x, ...)
-
-###  Example 3: 100% Wrong. Dots are for variables, not functions.
-my.function = function(x, ...)
-
-###  Example 4: For tell029.
-my_func.tion=function(arg_1,arg_2,...)
 ```
-Note:
-1. Most programming languages aren't insane enough to permit separate operators for assignment.
-2. `<-` is also the quickest route carpel tunnel.
