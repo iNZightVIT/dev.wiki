@@ -1,7 +1,7 @@
 Version numbering is important. Especially when things happen when you change the version number. Such as "automatic" software updates (that require a user to click something ... super automatic!).
 
 
-## Semantic Version Numbering: x.y.z
+### Semantic Version Numbering: x.y.z
 
 We try to use a three-component versioning system, where:
 
