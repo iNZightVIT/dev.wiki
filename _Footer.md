@@ -1,1 +1,1 @@
-iNZight Developer Documentation, 2015. A Guide to make fellow iNZighters happy. And to piss off ~~learn to spell~~ CP.
+Dummy's guide to being [Tom Elliott](http://github.com/tmelliott).
