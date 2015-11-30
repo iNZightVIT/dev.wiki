@@ -1,4 +1,4 @@
-The following are ~~~merely tips to help maintain your (and your successor's) sanity~~~ useful if you want to keep your job. It is not intended to be a presumptuous list of suggestions to enforce my preferences on you (many others have already beaten me to this).
+The following are ~~merely tips to help maintain your (and your successor's) sanity~~ useful if you want to keep your job. It is not intended to be a presumptuous list of suggestions to enforce my preferences on you (many others have already beaten me to this).
 
 * Let operators breathe (to avoid introcular trauma).
 ```{r}
