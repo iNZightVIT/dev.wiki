@@ -1,1 +1,1 @@
-iNZight Developer Documentation, 2015. A 100% serious guide to making fellow iNZighters happy.
+iNZight Developer Documentation, 2015. Also known as the 100% serious guide to being Tom Elliott ~~(nerd level over 9000)~~.
