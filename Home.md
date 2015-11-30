@@ -1,3 +1,3 @@
 Some tips to help keep you sane.
 
-**WARNING**: Please use the "Preview" option available instead of committing lots of petty changes. ~~You can't talk~~
+While the Wiki is currently open to contribution by anybody, if this privilege is abused, it will become restricted.
