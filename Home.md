@@ -1,1 +1,1 @@
-Welcome to the dev wiki!
+Some tips to help keep you sane.
