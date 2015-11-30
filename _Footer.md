@@ -1,1 +1,1 @@
-iNZight Developer Documentation, 2015.
+iNZight Developer Documentation, 2015. A 100% serious guide. |no jokes allowed|.
