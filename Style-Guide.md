@@ -20,7 +20,7 @@ poly5 <- function(x, a, b, c, d, e)
 poly5 <- function(x, a, b, c, d, e) a * x^5 + b * x^4 + c * x^3 + d * x^2 + e * x
 ```
 
-* Indent consistently - stick with your choice throughout the scrip (2 is best).
+* Indent consistently - stick with your choice throughout the script (2 is best).
 ```{r}
 ###  Example 1: OK
 if (1 > 2) {
