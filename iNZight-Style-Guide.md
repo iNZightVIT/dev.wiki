@@ -59,12 +59,12 @@ myDist(10, 20) + myDist(30, 40)
 
 * Stick with your choice of assignment operator. 
 ```{r}
-###  Example 1: The best way.
+###  Example 1: For iNZight developers.
 a <- 10
 b <- 20
 c <- a + b
 
-### Example 2: OK, better than Ex3 (but only just).
+### Example 2: For web-based developers.
 a = 10
 b = 20
 c = a + b
