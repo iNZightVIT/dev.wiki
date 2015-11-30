@@ -1,1 +1,1 @@
-iNZight Development Team, 2015.
+[iNZight Development Team] (http://cdn.meme.am/instances/500x/52967729.jpg), 2015.
