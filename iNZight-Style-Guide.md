@@ -57,7 +57,7 @@ myDist <- function(x, y) sqrt(x^2 + y^2)
 myDist(10, 20) + myDist(30, 40)
 ```
 
-* Stick with your choice of assignment operator. **WARNING** which ever you choose to stick to will be wrong.
+* Stick with your choice of assignment operator. Use `<-` ([Google, 2013](https://google.github.io/styleguide/Rguide.xml#assignment)).
 ```{r}
 ###  Example 1: For iNZight developers.
 a <- 10
