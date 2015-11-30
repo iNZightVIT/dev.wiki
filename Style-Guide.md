@@ -85,7 +85,7 @@ daxpy<-function(a,x,y)a*x+y
 ```
 
 
-* For the love of God and all that is dear to Emacs users, **don't use underscores**.
+* For the love of God and if you don't want to piss Tom off ~~all that is dear to Emacs users~~, **don't use underscores**.
 ```{r}
 ###  Example 1: Acceptable.
 myFunction <- function(x, ...)
