@@ -99,6 +99,6 @@ my.function = function(x, ...)
 ###  Example 4: For tell029.
 my_func.tion=function(arg_1,arg_2,...)
 ```
-(Note in the above how Github's syntax highlighting proves that the `<-` should be used for assignment)
-(Note that most programming languages aren't insane enough to have two separate operators for assignment)
-(Note also that `<-` is also the quickest route carpel tunnel)
+Note:
+1. Most programming languages aren't insane enough to permit separate operators for assignment.
+2. `<-` is also the quickest route carpel tunnel.
