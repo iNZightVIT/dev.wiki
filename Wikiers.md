@@ -1,2 +1,2 @@
-1. [Tom Elliott](http://cdn.meme.am/instances/500x/52967729.jpg)
-2. [Chris Park](http://github.com/cpi2025)  
+1. [Tom Elliott](http://github.com/tmelliott) - primary developer of iNZight R packages
+2. [Chris Park](http://github.com/cpi2025) - developer of [CAS](http://github.com/CAS) and other Shiny packages.
