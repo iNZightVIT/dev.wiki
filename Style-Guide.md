@@ -47,7 +47,7 @@ myDist(10, 20) + myDist(30, 40)
 sqrt(10^2 + 20^2) + sqrt(30^2 + 40^2)
 ```
 
-* Avoid repeating others - be lazy.
+* Avoid repeating others - be lazy. **LIKE**
 ```{r}
 ### Example 1: Awesome
 dist(c(10, 20)) + dist(c(30, 40))
