@@ -3,25 +3,24 @@ The following are merely tips to help maintain your (and your successor's) sanit
 * Let operators breathe (to avoid introcular trauma).
 ```{r}
 ###  Example 1: OK
-daxpy = function(a, x, y) a * x + y
+daxpy <- function(a, x, y) a * x + y
 
 ###  Example 2: NOT OK
-daxpy=function(a,x,y)a*x+y
+daxpy<-function(a,x,y)a*x+y
 ```
 
 
 * Try to use no more than 75 characters per line.
 ```{r}
 ###  Example 1: OK
-poly5 = 
-  function(x, a, b, c, d, e) 
-    a * x^5 + b * x^4 + c * x^3 + d * x^2 + e
+poly5 <- function(x, a, b, c, d, e) 
+  a * x^5 + b * x^4 + c * x^3 + d * x^2 + e
 
 ###  Example 2: Bit hard to read, isn't it?
-poly5 = function(x, a, b, c, d, e) a * x^5 + b * x^4 + c * x^3 + d * x^2 + e * x
+poly5 <- function(x, a, b, c, d, e) a * x^5 + b * x^4 + c * x^3 + d * x^2 + e * x
 ```
 
-* Indent consistently - stick with your choice throughout the script.
+* Indent consistently - stick with your choice throughout the scrip (2 is best).
 ```{r}
 ###  Example 1: OK
 if (1 > 2) {
@@ -41,11 +40,21 @@ if (1 > 2) {
 * Avoid repeating yourself - do the work once.
 ```{r}
 ### Example 1: OK
-dist = function(x, y) sqrt(x^2 + y^2)
+dist <- function(x, y) sqrt(x^2 + y^2)
 dist(10, 20) + dist(30, 40)
 
 ###  Example 2: NOT OK
 sqrt(10^2 + 20^2) + sqrt(30^2 + 40^2)
+```
+
+* Avoid repeating others - be lazy.
+```{r}
+### Example 1: Awesome
+dist(c(10, 20)) + dist(c(30, 40))
+
+### Example 2: Didn't do enough research.
+dist <- function(x, y) sqrt(x^2 + y^2)
+dist(10, 20) + dist(30, 40)
 ```
 
 * Stick with your choice of assignment operator. 
@@ -69,7 +78,7 @@ c = a + b
 * Comment on your code - your successor and the future you will love you for it.
 ```{r}
 ###  Example 1: daxpy refers to double (variable type) a times x plus y.
-daxpy = function(a, x, y) a * x + y
+daxpy <- function(a, x, y) a * x + y
 
 ###  Example 2: What the hell is daxpy? (worst case scenario)
 daxpy<-function(a,x,y)a*x+y
