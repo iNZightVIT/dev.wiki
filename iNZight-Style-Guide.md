@@ -3,21 +3,21 @@ The following are ~~merely tips to help maintain your (and your successor's) san
 * Let operators breathe (to avoid introcular trauma).
 ```{r}
 ###  Example 1: OK
-daxpy <- function(a, x, y) a * x + y
+daxpy = function(a, x, y) a * x + y
 
 ###  Example 2: NOT OK
-daxpy<-function(a,x,y)a*x+y
+daxpy=function(a,x,y)a*x+y
 ```
 
 
 * Try to use no more than 75 characters per line. If you're developing Lite or CAS, go with 70 :+1: 
 ```{r}
 ###  Example 1: OK
-poly5 <- function(x, a, b, c, d, e) 
+poly5 = function(x, a, b, c, d, e) 
   a * x^5 + b * x^4 + c * x^3 + d * x^2 + e
 
 ###  Example 2: Bit hard to read, isn't it?
-poly5 <- function(x, a, b, c, d, e) a * x^5 + b * x^4 + c * x^3 + d * x^2 + e * x
+poly5 = function(x, a, b, c, d, e) a * x^5 + b * x^4 + c * x^3 + d * x^2 + e * x
 ```
 
 * Indent consistently - stick with your choice throughout the script (2 is best).
@@ -40,7 +40,7 @@ if (1 > 2) {
 * Avoid repeating yourself - do the work once.
 ```{r}
 ### Example 1: OK
-myDist <- function(x, y) sqrt(x^2 + y^2)
+myDist = function(x, y) sqrt(x^2 + y^2)
 myDist(10, 20) + myDist(30, 40)
 
 ###  Example 2: NOT OK
@@ -53,7 +53,7 @@ sqrt(10^2 + 20^2) + sqrt(30^2 + 40^2)
 dist(c(10, 20)) + dist(c(30, 40))
 
 ### Example 2: Didn't do enough research.
-myDist <- function(x, y) sqrt(x^2 + y^2)
+myDist = function(x, y) sqrt(x^2 + y^2)
 myDist(10, 20) + myDist(30, 40)
 ```
 
@@ -78,18 +78,18 @@ c = a + b
 * Comment on your code - your successor and the future you will love you for it.
 ```{r}
 ###  Example 1: daxpy refers to double (variable type) a times x plus y.
-daxpy <- function(a, x, y) a * x + y
+daxpy = function(a, x, y) a * x + y
 
 ###  Example 2: What the hell is daxpy? (worst case scenario)
-daxpy<-function(a,x,y)a*x+y
+daxpy=function(a,x,y)a*x+y
 ```
 
 
 * For the love of God and all that is dear to Emacs users, **don't use underscores**.
 ```{r}
 ###  Example 1: Acceptable.
-myFunction <- function(x, ...)
+myFunction = function(x, ...)
 
 ###  Example 2: You're fired.
-my_function <- function(x, ...)
+my_function = function(x, ...)
 ```
