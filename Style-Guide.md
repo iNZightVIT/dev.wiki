@@ -50,16 +50,17 @@ sqrt(10^2 + 20^2) + sqrt(30^2 + 40^2)
 
 * Stick with your choice of assignment operator. 
 ```{r}
-###  Example 1: OK
+###  Example 1: The best way.
 a <- 10
 b <- 20
 c <- a + b
 
+### Example 2: OK, better than Ex3 (but only just).
 a = 10
 b = 20
 c = a + b
 
-###  Example 2: Just annoying to read.
+###  Example 3: Just don't do it this way.
 a = 10
 b <- 20
 c = a + b
