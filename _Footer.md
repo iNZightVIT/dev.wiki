@@ -1,1 +1,1 @@
-iNZight Developer Documentation, 2015. A 100% serious guide. |no jokes allowed|.
+iNZight Developer Documentation, 2015. A 100% serious guide to making Tom happy.
