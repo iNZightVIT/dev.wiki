@@ -40,8 +40,8 @@ if (1 > 2) {
 * Avoid repeating yourself - do the work once.
 ```{r}
 ### Example 1: OK
-dist <- function(x, y) sqrt(x^2 + y^2)
-dist(10, 20) + dist(30, 40)
+myDist <- function(x, y) sqrt(x^2 + y^2)
+myDist(10, 20) + myDist(30, 40)
 
 ###  Example 2: NOT OK
 sqrt(10^2 + 20^2) + sqrt(30^2 + 40^2)
@@ -53,8 +53,8 @@ sqrt(10^2 + 20^2) + sqrt(30^2 + 40^2)
 dist(c(10, 20)) + dist(c(30, 40))
 
 ### Example 2: Didn't do enough research.
-dist <- function(x, y) sqrt(x^2 + y^2)
-dist(10, 20) + dist(30, 40)
+myDist <- function(x, y) sqrt(x^2 + y^2)
+myDist(10, 20) + myDist(30, 40)
 ```
 
 * Stick with your choice of assignment operator. 
@@ -85,3 +85,10 @@ daxpy<-function(a,x,y)a*x+y
 ```
 
 
+* For the love of God and all that is dear to Emacs users, **don't use underscores**.
+```{r}
+### Example 1: Acceptable.
+myFunction <- function(x, ...)
+
+### Example 2: You're fired.
+my_function <- function(x, ...)
