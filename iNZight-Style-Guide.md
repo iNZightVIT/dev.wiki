@@ -97,3 +97,5 @@ my_function <- function(x, ...)
 my.function = function(x, ...)
 ```
 (Note in the above how Github's syntax highlighting proves that the `<-` should be used for assignment)
+(Note that most programming languages aren't insane enough to have two separate operators for assignment)
+(Note also that `<-` is also the quickest route carpel tunnel)
