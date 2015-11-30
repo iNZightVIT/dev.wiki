@@ -1,1 +1,1 @@
-Dummy's guide to being [Tom Elliott](http://github.com/tmelliott).
+iNZight Development Team, 2015. Do not edit without consent.
