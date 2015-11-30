@@ -1,4 +1,4 @@
 Some tips to help keep you sane.
 
 
-**WARNING**: Under @tell029 censorship.
+**WARNING**: ~~Under censorship~~ we didn't have a Wiki until now, so we are all insane.
