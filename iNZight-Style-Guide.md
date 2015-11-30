@@ -96,4 +96,4 @@ my_function <- function(x, ...)
 ###  Example 3: 100% Wrong. Dots are for variables, not functions.
 my.function = function(x, ...)
 ```
-(Note in the above how Github's syntax highlighting proves that dots are for variables.)
+(Note in the above how Github's syntax highlighting proves that the `<-` should be used for assignment)
