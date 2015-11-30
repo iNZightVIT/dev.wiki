@@ -57,7 +57,7 @@ myDist <- function(x, y) sqrt(x^2 + y^2)
 myDist(10, 20) + myDist(30, 40)
 ```
 
-* Stick with your choice of assignment operator. 
+* Stick with your choice of assignment operator. **WARNING** which ever you choose to stick to will be wrong.
 ```{r}
 ###  Example 1: For iNZight developers.
 a <- 10
@@ -93,5 +93,5 @@ myFunction <- function(x, ...)
 ###  Example 2: You're fired.
 my_function <- function(x, ...)
 
-###  Example 3: I personally like dots. They're rather pretty.
+###  Example 3: 100% Wrong. Dots are for variables, not functions.
 my.function = function(x, ...)
