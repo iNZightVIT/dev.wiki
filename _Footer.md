@@ -1,1 +1,1 @@
-iNZight Development Team, 2015. Do not edit without consent.
+iNZight Development Team, 2015.
