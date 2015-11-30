@@ -1,4 +1,4 @@
 Some tips to help keep you sane.
 
 
-**WARNING**: Under dictatorship.
+**WARNING**: Under @tell029 censorship.
