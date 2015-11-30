@@ -1,4 +1,4 @@
 Some tips to help keep you sane.
 
 
-**WARNING**: assignment war.
+**WARNING**: if you change my changes I will block you.
