@@ -30,6 +30,6 @@ If you are working on a development version (hopefully on a development branch!!
 If the software is in beta, it has a version *less than 1* (i.e., `0.3.2`). However, once it's released to the public, you typically give it version `1.0.0`. Don't release something as version `0.1.0` or, worse, `0.0.1`!!!
 
 
-### R Packages
+## R Packages
 
 In the `DESCRIPTION` file there is a version and a date - these get incremented when you change things. Remember, when you develop something, make a dev branch, add `-900` to the version, and then when you're ready to make it live, make sure it can be merged, increment the version number correctly, and make a pull request. Thanks.
