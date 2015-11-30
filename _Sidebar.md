@@ -1,2 +1,2 @@
-1. [[Common Practices|Common-Practices]]
-  - [[Versioning|Versioning]]
+1. [[|Versioning]]
+2. [[|Style-Guide]]
