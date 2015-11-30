@@ -65,7 +65,7 @@ b <- 20
 c = a + b
 ```
 
-* Comment on your code - your successor will love you for it.
+* Comment on your code - your successor and the future you will love you for it.
 ```{r}
 ###  Example 1: daxpy refers to double (variable type) a times x plus y.
 daxpy = function(a, x, y) a * x + y
