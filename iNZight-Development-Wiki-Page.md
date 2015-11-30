@@ -1,1 +1,1 @@
-Due to overwhelming demand, here is a Wiki dedicated to the amazing developers ~~slaves~~ of iNZight.
+Due to overwhelming demand, here is a Wiki dedicated to the amazing developers ~~slaves~~ of iNZight.  
