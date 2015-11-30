@@ -1,4 +1,4 @@
-The following are ~~merely tips to help maintain your (and your successor's) sanity~~ useful if you want to keep your job. It is ~~not~~ intended to be a presumptuous list of suggestions to enforce my preferences on you (many others have already beaten me to this).
+The following are ~~merely tips to help maintain your (and your successor's) sanity~~ useful if you want to keep your job. It is ~~not~~ intended to be a presumptuous list of suggestions to enforce my preferences on you (many others have already beaten me to this - e.g. [Google, 2013](https://google.github.io/styleguide/Rguide.xml#assignment).
 
 * Let operators breathe (to avoid introcular trauma).
 ```{r}
@@ -57,7 +57,7 @@ myDist <- function(x, y) sqrt(x^2 + y^2)
 myDist(10, 20) + myDist(30, 40)
 ```
 
-* Stick with your choice of assignment operator. Use `<-` ([Google, 2013](https://google.github.io/styleguide/Rguide.xml#assignment)).
+* Stick with your choice of assignment operator.
 ```{r}
 ###  Example 1: For iNZight developers.
 a <- 10
