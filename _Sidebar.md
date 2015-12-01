@@ -5,11 +5,15 @@
   * [[Style Guide|iNZight Style Guide]]
   * [[Git Basics]]
 
-3. Development
+3. Main Development
   * [[Forking and Pull Requests]]
   * [[Versioning|Versioning]]
   * [[New Ideas|New Ideas]]
 
-4. Miscellaneous
+4. Web Development
+  * [[Docker|Docker]]
+  * [[File Permissions|File Permissions]]
+
+5. Miscellaneous
   * [[Wikiers|Wikiers]]
   * [[News|News]]
