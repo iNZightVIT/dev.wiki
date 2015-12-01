@@ -1,0 +1,1 @@
+It's 2015 - static graphs are a thing of the past. Perhaps the best course of action is to produce a plot using **iNZightPlots** then exporting it as a SVG file...using **gridSVG**? 
