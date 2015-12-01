@@ -2,9 +2,9 @@
 
 2. Getting Started
   * [[Setting Up]]
-  * [[Style Guide|iNZight Style Guide]]
   * [[R Basics]]
   * [[Git Basics]]
+  * [[R Style Guide|iNZight Style Guide]]
 
 3. Main Development
   * [[Forking and Pull Requests]]
