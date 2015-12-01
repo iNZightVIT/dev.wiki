@@ -10,7 +10,7 @@ daxpy=function(a,x,y)a*x+y
 ```
 
 
-* Try to use no more than 80 characters per line. If you're developing Lite or CAS, go with 70 :+1: 
+* Try to use no more than 80 characters per line. ~~If you're developing Lite or CAS, go with 70 :+1:~~
 ```{r}
 ###  Example 1: OK
 poly5 = function(x, a, b, c, d, e) 
