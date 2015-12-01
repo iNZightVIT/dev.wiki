@@ -73,7 +73,7 @@ server =
   }
 ```
 * Reactive containers: Handle dynamic/reactive parameters using reactive containers (`reactiveValues`) rather than polluting the top level.
-* Isolate reactivity: Use `isolate` with `observe` liberally to avoid unnecessary reactive overhead. 
+* Isolate reactivity: Use `isolate` with `observe` liberally to avoid reactive overhead. 
 * Check inputs: Perform input checks religiously using `validate`.
 
 
