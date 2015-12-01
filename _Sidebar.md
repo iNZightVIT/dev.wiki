@@ -1,10 +1,9 @@
 1. [[Home|Home]]
-2. Admin
+2. Development 
   * [[Versioning|Versioning]]
   * [[Style Guide|iNZight Style Guide]]
-3. Development
-  * [[Intro to gWidgets + Reference Classes|Introduction to gWidgets and Reference Classes]]
+3. Wishlist
   * [[New Ideas|New Ideas]]
-4. Miscellaneous
+4. Other
   * [[Wikiers|Wikiers]]
   * [[News|News]]
