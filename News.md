@@ -4,3 +4,5 @@ http://www.nzherald.co.nz/nz/news/article.cfm?c_id=1&objectid=11553961
 
 
 #### iNZight developer found dead after writing facetious and writing nonsense on the wiki.
+
+> ...the police have decided not to press any charges, as they themselves understand the traumatic experience of trying to maintain a Wiki that is continually being vandalised by the very people who requested it in the first place.
