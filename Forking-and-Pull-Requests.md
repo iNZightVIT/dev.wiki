@@ -31,4 +31,4 @@ If you haven't modified the same code, you should be OK. [More information here]
 
 ## Pull Requests
 
-These are pretty easy if you've forked a repository. Just go to your forked copy of the repository (for example, https://github.com/user123/iNZightVIT) and click "Compare & Review". In most cases you'll just add some comments about what you've done, and click "Create Pull Request". If it's more complicated, [check this out](https://help.github.com/articles/using-pull-requests/).
+These are pretty easy if you've forked a repository. Just go to your forked copy of the repository (for example, https://github.com/user123/iNZightTS) and click "Compare & Review". In most cases you'll just add some comments about what you've done, and click "Create Pull Request". If it's more complicated, [check this out](https://help.github.com/articles/using-pull-requests/).
