@@ -1,1 +1,1 @@
-[iNZight Development Team] (http://cdn.meme.am/instances/500x/52967729.jpg), 2015.
+[iNZight Development Team] (http://www.stats.org.nz/Newsletter65/images/chriswild2.jpg), 2015.
