@@ -1,5 +1,5 @@
 We have loads of new ideas that we want to implement in iNZight. Here are some of the main ones that should fit into a fairly "self-contained" project.
-
+- New version numbering: Starting with 3, add digits of pi.
 - [[More advanced data loading|Data Loading/Importing]]
 - [[Maps module|Visualising Map Data]]
 - [[New Time Series module|Time Series Update]]
