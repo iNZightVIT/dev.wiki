@@ -5,4 +5,4 @@
 
 #### iNZight developer found dead after writing facetious and writing nonsense on the wiki.
 
-> ...Tom Elliot, a 24 year old PhD student from the University of Auckland, was found dead in Albert Park in central Auckland this afternoon...the police have decided not to press any charges, as they themselves understand the traumatic experience of trying to maintain a Wiki that is continually being vandalized by the very people who requested it in the first place. 
+> ...Tom Elliot, a 24 year old PhD student from the University of Auckland, was found dead in Albert Park in central Auckland this afternoon...the police have decided not to press any charges, as they themselves understand the traumatic experience of trying to maintain a Wiki that is continually being vandalised by the very people who requested it in the first place. 
