@@ -6,6 +6,8 @@ If you're not really keen, read the important parts:
 - [Branches](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
 - [SSH Keys](https://git-scm.com/book/en/v2/Git-on-the-Server-Generating-Your-SSH-Public-Key)
 
+If you're lazy, read this
+- [Git - no deep shit] (http://rogerdudler.github.io/git-guide/)
 
 In short, your typical workflow will look something like:
 ```{bash}
