@@ -1,4 +1,4 @@
-**DISCLAIMER**: *This guide was written a while ago. Please use it as a very basic guide only! It'll be updated/replaced when time permits.*
+**DISCLAIMER**: *This guide was written a while ago. Please use it as a very basic guide only! It'll be updated/replaced when time permits. One wikier feels that this is unnecessary...*
 
 ## The Basic Difference from complier/byte-code/Imperative programming to R
 ### complier and interpreter
