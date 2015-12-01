@@ -13,7 +13,7 @@
 4. Shiny Development
   * [[Shiny Basics|Shiny]]
   * [[Docker Basics|Docker]]
-
+  
 5. Miscellaneous
   * [[Wikiers|Wikiers]]
   * [[News|News]]
