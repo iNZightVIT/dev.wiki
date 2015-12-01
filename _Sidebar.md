@@ -10,9 +10,9 @@
   * [[Versioning|Versioning]]
   * [[New Ideas|New Ideas]]
 
-4. Shiny App Development
-  * [[Docker|Docker]]
-  * [[File Permissions|File Permissions]]
+4. Shiny Development
+  * [[Shiny Basics|Shiny]]
+  * [[Docker Basics|Docker]]
 
 5. Miscellaneous
   * [[Wikiers|Wikiers]]
