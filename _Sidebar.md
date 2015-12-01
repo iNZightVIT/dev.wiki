@@ -1,5 +1,12 @@
-- [[Home|Home]]
-* [[Versioning|Versioning]]
-* [[Style Guide|iNZight Style Guide]]
-* [[Wikiers|Wikiers]]
-* [[News|News]]
+1. [[Home|Home]]
+
+2. Admin
+  * [[Versioning|Versioning]]
+  * [[Style Guide|iNZight Style Guide]]
+
+3. Development
+  * [[New Ideas|New Ideas]]
+
+4. Miscellaneous
+  * [[Wikiers|Wikiers]]
+  * [[News|News]]
