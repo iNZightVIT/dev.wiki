@@ -1,6 +1,6 @@
 **Brief** intro to R...
 
-1. File I/O
-2. Times/Dates 
-3. Graphics (Tom?)
-4. Models (Tom?)
+1. File I/O - `scan`, `file`, `readLines`, `writeLines`, `write`
+2. Times/Dates - POSIX...(useful for future TS)
+3. Graphics (Tom?) - Base, Grid (incl. Lattice/ggplot2/etc)
+4. Models (Tom?) - models in iNZight...
