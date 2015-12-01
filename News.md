@@ -1,3 +1,6 @@
 http://www.nzherald.co.nz/nz/news/article.cfm?c_id=1&objectid=11553961
 
 > ...the defendant took a pair of rubber gloves, a hoodie and a balaclava and drove to the campus. She hid in the registry office's cleaning cupboard and under a bed until staff had gone home and the building was locked up. Using a steel bracket and other metal implements she smashed her way into various rooms in search of the exam papers, setting off silent alarms as she ransacked the offices.
+
+
+#### iNZight developer found dead after writing facetious and writing nonsense on the wiki.
