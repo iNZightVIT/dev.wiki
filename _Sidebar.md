@@ -10,7 +10,7 @@
   * [[Versioning|Versioning]]
   * [[New Ideas|New Ideas]]
 
-4. Web Development
+4. Shiny App Development
   * [[Docker|Docker]]
   * [[File Permissions|File Permissions]]
 
