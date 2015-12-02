@@ -8,6 +8,7 @@
 3. Main Development
   * [[Forking and Pull Requests]]
   * [[Versioning|Versioning]]
+  * [[Package Structure]]
   * [[New Ideas|New Ideas]]
 
 4. Shiny Development
