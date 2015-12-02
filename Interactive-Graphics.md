@@ -18,4 +18,4 @@ iNZightJS(x, y, ...) {
 
 __Footnotes__
 
-* Of course it could just be a new suite of functions, but there will be a lot of them! Methods for different types of plots, methods for adding interactivity widgets, etc. Again, it will potentially import a bunch of packages and we don't want to introduce these anywhere they aren't needed (Lite?). 
+\* Of course it could just be a new suite of functions, but there will be a lot of them! Methods for different types of plots, methods for adding interactivity widgets, etc. Again, it will potentially import a bunch of packages and we don't want to introduce these anywhere they aren't needed (Lite?). 
