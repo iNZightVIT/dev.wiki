@@ -47,7 +47,7 @@ myDist(10, 20) + myDist(30, 40)
 sqrt(10^2 + 20^2) + sqrt(30^2 + 40^2)
 ```
 
-* Avoid repeating others - be lazy. **LIKE**
+* Avoid repeating others - be lazy. 
 ```{r}
 ### Example 1: Awesome
 dist(c(10, 20)) + dist(c(30, 40))
@@ -90,6 +90,6 @@ daxpy=function(a,x,y)a*x+y
 ###  Example 1: Acceptable.
 myFunction = function(x, ...)
 
-###  Example 2: You're fired.
+###  Example 2: "You're fired." - Tom Elliott
 my_function = function(x, ...)
 ``` 
