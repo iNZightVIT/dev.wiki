@@ -6,6 +6,7 @@ We have loads of new ideas that we want to implement in iNZight. Here are some o
 - [[Multiple Response module|Multiple Response Module]]
 - [[Add-on modules|Modules]]
 - [[Interactive Graphics]]
+- [[GTK to Qt]]
  
 
 __Writing R Code History__  
