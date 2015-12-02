@@ -1,4 +1,4 @@
-In a collaborative environment, the basic "push/pull" workflow isn't enough, especially if you are working on the same package. Additionally, many of the build features in iNZight build directly from the master branch of the repository, which means any changes&mdash;whether intended or not&mdash;will be pushed live onto the repository from which users update. For this reason, we'll try to use forks and pull requests (PR) to try avoid introducing major bugs.
+In a collaborative environment, sometimes the basic "push/pull" workflow isn't enough, especially if you are working on the same package. Additionally, many of the build features in iNZight build directly from the master branch of the repository, which means any changes&mdash;whether intended or not&mdash;will be pushed live onto the repository from which users update. For this reason, we'll try to use forks and pull requests (PR) to try avoid introducing major bugs.
 
 ## Forks
 
