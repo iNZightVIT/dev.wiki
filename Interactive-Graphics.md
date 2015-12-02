@@ -1,6 +1,6 @@
 It's 2015 - static graphs are a thing of the past. Perhaps the best course of action is to produce a plot using **iNZightPlots** then exporting it as a SVG file and adding interactivity using JS code...
 
-If someone clever wants to write a, I dunno, `iNZight2JS` package that goes:
+If someone clever wants to write a, I dunno, `iNZight2JS` package (or just a new function in iNZightPlots?) that goes:
 ```{r}
 iNZightJS(x, y, ...) {
   p <- iNZightPlot(x, y, ...)
