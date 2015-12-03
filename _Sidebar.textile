@@ -3,8 +3,8 @@
 2. Getting Started
   * [[Setting Up]]
   * [[Git Basics]]
-  * [[Markdown Basics]]
   * [[R Style Guide|iNZight Style Guide]]
+  * [[Markdown Basics]]
 
 3. Main Development
   * [[Forking and Pull Requests]]
