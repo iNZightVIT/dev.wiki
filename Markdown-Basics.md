@@ -5,7 +5,7 @@ Did you actually write this yourself? -> Yes...?
 
 ### Headings
 
-Headings must be preceded by one or more <kbd>#</kbd> symbols. These are equivalent to the <kbd><h></kbd> tag in HTML; <kbd>#</kbd> = <kbd>\<h1></kbd>, <kbd>##</kbd> = <kbd>\<h2></kbd>, etc. Adding more <kbd>#</kbd> results in smaller headings (i.e. more or less).
+Headings must be preceded by one or more <kbd>#</kbd> symbols. These are equivalent to the <kbd>\<h></kbd> tag in HTML; <kbd>#</kbd> = <kbd>\<h1></kbd>, <kbd>##</kbd> = <kbd>\<h2></kbd>, etc. Adding more <kbd>#</kbd> results in smaller headings (i.e. more or less).
 ```{markdown}
 # Largest 
 ##  Second Largest
