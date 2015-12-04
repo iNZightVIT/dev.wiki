@@ -1,1 +1,1 @@
-This is the Shiny Development Wiki wher eyou can read and write documentation related to the development of Shiny applications for iNZight and its related projects.
+This is the Shiny Development Wiki where eyou can read and write documentation related to the development of Shiny applications for iNZight and its related projects.
