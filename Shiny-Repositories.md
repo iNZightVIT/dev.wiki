@@ -5,9 +5,9 @@ There are five repositories hosting Shiny applications under `iNZightVIT`. Two o
 |:-----------------|:-------------|:-----------| :---- |
 | [CAS]            | Tool for visualizing student data from [Census at School]. | [Chris] | Active | 
 | [iNZight Lite]   | Online version of [iNZight], preceded by [iNZight Online]. | [Chris], [Christoph], [Shengwei] | Active | 
-| [iNZight Online] | Online version of [iNZight], succeeded by [iNZight Lite]. | [Junjie], [Christoph] | Inactive | 
-| [Probability]    | Tool for teaching probabilistic concepts. | [David] | Inactive | 
-| [mortalityMAORI] | Tool for visualizing mortality data. | [Junjie] | Inactive |
+| [iNZight Online] | Online version of [iNZight], succeeded by [iNZight Lite]. | [Christoph], [Junjie] | Inactive | 
+| [Probability]    | Tool for teaching probabilistic concepts at [UOA]. | [David] | Inactive | 
+| [mortalityMAORI] | Tool for visualizing mortality data at [UOA]. | [Junjie] | Inactive |
 
 [iNZight]: <https://www.stat.auckland.ac.nz/~wild/iNZight/index.php>
 [iNZight Lite]: <https://github.com/iNZightVIT/Lite>
@@ -16,6 +16,7 @@ There are five repositories hosting Shiny applications under `iNZightVIT`. Two o
 [iNZight Online]: <https://github.com/iNZightVIT/iNZight-Online>
 [Probability]: <https://github.com/iNZightVIT/Probability>
 [mortalityMAORI]: <https://github.com/iNZightVIT/mortalityMAORI>
+[UOA]: <https://www.stat.auckland.ac.nz/en.html>
 
 [Chris]: <https://github.com/cpi2025>
 [Christoph]: <https://github.com/sharko666>
