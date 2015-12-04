@@ -12,7 +12,7 @@
   * [[Package Structure]]
   * [[New Ideas|New Ideas]]
 
-4. Shiny Development
+4. [[Shiny Development | Shiny Development]]
   * [[Shiny Basics|Shiny]]
   * [[Docker Basics|Docker]]
   * [[Shiny Style Guide]]
