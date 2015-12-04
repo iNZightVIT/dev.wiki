@@ -16,6 +16,7 @@
   * [[Shiny Basics|Shiny]]
   * [[Docker Basics|Docker]]
   * [[Shiny Style Guide]]
+  * [[Package Directory]]
 
 5. Miscellaneous
   * [[Wikiers|Wikiers]]
