@@ -6,7 +6,6 @@ We have loads of new ideas that we want to implement in iNZight. Here are some o
 - [[Multiple Response module|Multiple Response Module]]
 - [[Add-on modules|Modules]]
 - [[Interactive Graphics]]
-- [[GTK to Qt]]
  
 
 __Writing R Code History__  
@@ -18,3 +17,8 @@ Some related projects:
 
 __Online VIT module__  
 Either something implemented in Shiny that outputs an SVG that can be animated by javascript, or just a javascript page that loads data into memory, and generates the plots and animates them, all without sending any requests off to the server.
+
+
+Some very unlikely projects:
+
+__[[GTK to Qt]]__
