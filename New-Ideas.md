@@ -21,4 +21,4 @@ Either something implemented in Shiny that outputs an SVG that can be animated b
 
 Some very unlikely projects:
 
-__[[GTK to Qt]]__ - would require a complete rewrite, which&mdash;if ever done&mdash;wont be done in R.
+__[[GTK to Qt]]__ (for portability) - would require a complete rewrite, which&mdash;if ever done&mdash;wont be done in R.
