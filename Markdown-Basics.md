@@ -1,5 +1,3 @@
-Did you actually write this yourself? -> Yes...?
-
 ### Introduction
 [Markdown](http://daringfireball.net/projects/markdown/) is a plain text formatting tool that converts plain text to HTML. All descriptions in GitHub are written using [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown/) (GFM), which is an extension of [Standard Markdown](http://daringfireball.net/projects/markdown/) (SM). Familiarity with GFM allows you to write more readable and structured descriptions for documentation/reporting issues/pull requests. In this document, we will just cover some of the basics of SM.
 
