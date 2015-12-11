@@ -71,7 +71,7 @@ c = a + b
 
 ###  Example 3: Just don't do it this way.
 a = 10
-b = 20
+b <- 20
 c = a + b
 ```
 
