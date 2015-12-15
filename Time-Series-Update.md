@@ -13,7 +13,15 @@ The first issue is the extremely limited number of methods for coding date forma
 which doesn't cover anything even remotely standard.
 
 We want to be able to read in _any_ standard type of date (and maybe even non-standard), even if some require user input to get it right. For example, `2014-04-01` would be the most standard way. But maybe someone has been given data in the form `01042014` to mean "the first of April, 2014". We just provide a simple (standard) method of specifying the format, `%d%M%Y`.
+>> This kind of approach sort of implies adopting POSIX classes - which is intended for dates and times with time zone control, and more oriented towards calendar-time data sets. If you want generality, its probably best to just tick with *ts()* but show plenty of example of using the *frequency* argument. For example..
 
+```{r}
+###  "x" is some equally-spaced time series data set.
+ts(x, frequency = 52) ##  Weekly
+ts(x, frequency = 12) ##  Monthly
+ts(x, frequency = 4)  ##  Quarterly
+...
+```
 
 ### User Interaction Work Flow
 
