@@ -13,7 +13,7 @@ We can add new images, tags, and meta info on the public repository for our appl
 
 For example, if a change is made to the Dockerfile on the `dev` branch of [CAS], changes are pushed back to the remote branch of `dev`, triggering a 'dev'-tagged build for `uoa-inzight-cas` in [Docker Hub]. It is also possible to trigger a manual image build corresponding to `dev`.
 
-Once the build is complete, you can update the corresponding image with the specified tag name in the [iNZight Test Server]. Note that the following hierarchical package structure is adopted with iNZight-related apps:
+Once the build is complete, you can update the corresponding image with the specified tag name in our [Update Platform]. Note that the following hierarchical package structure is adopted with iNZight-related apps:
 
 
 ![iNZight Tree](https://github.com/iNZightVIT/CAS/blob/master/dev/images/inzight.png)
@@ -21,5 +21,5 @@ Once the build is complete, you can update the corresponding image with the spec
 [Docker]:https://www.docker.com/
 [Docker Hub]:https://hub.docker.com/u/scienceis/ 
 [CAS]:https://github.com/webplumbr/uoa-inzight-cas
-[iNZight Test Server]:test-pods.auckland.ac.nz/admin
+[Update Platform]:http://test-pods.auckland.ac.nz/admin
 
