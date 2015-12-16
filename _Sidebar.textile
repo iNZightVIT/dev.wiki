@@ -14,7 +14,7 @@
 
 4. [[Shiny Development | Shiny Development]]
   * [[Shiny Basics|Shiny]]
-  * [[Docker Basics|https://github.com/iNZightVIT/CAS/blob/master/dev/dev.md]]
+  * [[Docker Basics|Docker Basics]]
   * [[Shiny Style Guide]]
   * [[Shiny Repositories]]
 
