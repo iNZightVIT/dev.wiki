@@ -9,6 +9,7 @@
 3. Main Development
   * [[Forking and Pull Requests]]
   * [[Versioning|Versioning]]
+  * [[Documenting Changes]]
   * [[Package Structure]]
   * [[New Ideas|New Ideas]]
 
