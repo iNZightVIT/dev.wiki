@@ -78,8 +78,8 @@ c = a + b
 __A few notes on assignment operators:__
 This applied to GUI development in iNZight, not sure about Shiny. The `<-` operator is preferred for a few reasons. If you are assignment a property, you __have__ to use `<<-`, so for consistency `<-` should be used for internal assignment. Second, many functions within a reference class are defined as part of a __list__, and so they must be "assigned" using `=`:
 ```{r}
-stuff = list(a = function() { ... },
-             b = function() { ... })
+stuff <- list(a = function() { ... },
+              b = function() { ... })
 ```
 Thus, by using `<-` it is easier to tell quickly whether a function is a __method__ of the object, or just a standalone function.
 
