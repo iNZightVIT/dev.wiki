@@ -59,8 +59,7 @@ myDist(10, 20) + myDist(30, 40)
 
 * Stick with your choice of assignment operator.
 ```{r}
-###  Example 1: For iNZight developers - especially when working with Reference Classes!
-###             Because `<-` and `<<-` are both needed, so it's more consistent to use:
+###  Example 1: For iNZight developers
 a <- 10
 b <- 20
 c <- a + b
@@ -76,12 +75,15 @@ b <- 20
 c = a + b
 ```
 __A few notes on assignment operators:__
-This applied to GUI development in iNZight, not sure about Shiny. The `<-` operator is preferred for a few reasons. If you are assignment a property, you __have__ to use `<<-`, so for consistency `<-` should be used for internal assignment. Second, many functions within a reference class are defined as part of a __list__, and so they must be "assigned" using `=`:
+This applies to GUI development in iNZight (not sure about Shiny). The `<-` operator is preferred for a few reasons: 
+1. If you are assignment a property, you __have__ to use `<<-`, so for consistency `<-` should be used for internal assignment.
+2. Any functions within a reference class are defined as part of a __list__, and so they must be "assigned" using `=`:
 ```{r}
 stuff <- list(a = function() { ... },
               b = function() { ... })
 ```
 Thus, by using `<-` it is easier to tell quickly whether a function is a __method__ of the object, or just a standalone function.
+3. It's better.
 
 * Comment on your code - your successor and the future you will love you for it.
 ```{r}
