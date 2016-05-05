@@ -18,7 +18,3 @@
   * [[Docker Basics|Docker Basics]]
   * [[Shiny Style Guide]]
   * [[Shiny Repositories]]
-
-5. Miscellaneous
-  * [[Wikiers|Wikiers]]
-  * [[News|News]]
