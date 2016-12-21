@@ -1,11 +1,11 @@
 We have loads of new ideas that we want to implement in iNZight. Here are some of the main ones that should fit into a fairly "self-contained" project.
 
-- [[More advanced data loading|Data Loading/Importing]]
+- [[More advanced data loading|Data Loading/Importing]] - underway
 - [[Maps module|Visualising Map Data]] - underway
-- [[New Time Series module|Time Series Update]]
+- [[New Time Series module|Time Series Update]] - underway
 - [[Multiple Response module|Multiple Response Module]] - underway
 - [[Add-on modules|Modules]]
-- [[Interactive Graphics]]
+- [[Interactive Graphics]] - underway
  
 
 __Writing R Code History__  
