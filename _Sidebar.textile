@@ -11,6 +11,7 @@
   * [[Versioning|Versioning]]
   * [[Documenting Changes]]
   * [[Package Structure]]
+  * [[CI Deployment]]
   * [[New Ideas|New Ideas]]
 
 4. [[Shiny Development | Shiny Development]]
